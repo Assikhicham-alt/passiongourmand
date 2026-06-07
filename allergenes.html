@@ -1,0 +1,165 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Allergènes — Passion Gourmand'</title>
+  <link rel="stylesheet" href="legal.css" />
+  <style>
+    .allergen-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px,1fr)); gap: 16px; margin: 24px 0; }
+    .allergen-card {
+      background: #fff; border: 1px solid rgba(247,37,133,0.12);
+      border-radius: 16px; padding: 20px 16px; text-align: center;
+      transition: transform 0.2s, box-shadow 0.2s;
+    }
+    .allergen-card:hover { transform: translateY(-3px); box-shadow: 0 8px 30px rgba(247,37,133,0.12); }
+    .allergen-card.present { border-color: rgba(247,37,133,0.35); background: linear-gradient(135deg,rgba(247,37,133,0.04),rgba(249,199,79,0.04)); }
+    .allergen-icon { font-size: 2.2rem; margin-bottom: 8px; }
+    .allergen-name { font-size: 0.85rem; font-weight: 700; color: #1C0A1A; margin-bottom: 4px; }
+    .allergen-status { font-size: 0.75rem; font-weight: 600; padding: 3px 10px; border-radius: 50px; display: inline-block; }
+    .status-present { background: rgba(247,37,133,0.12); color: #F72585; }
+    .status-possible { background: rgba(249,199,79,0.2); color: #B87000; }
+    [data-theme="dark"] .allergen-card { background: #1E1020; border-color: rgba(247,37,133,0.15); }
+    [data-theme="dark"] .allergen-name { color: #F5E6EF; }
+    [data-theme="dark"] .allergen-card.present { background: linear-gradient(135deg,rgba(247,37,133,0.08),rgba(249,199,79,0.04)); }
+  </style>
+</head>
+<body>
+<nav class="legal-nav">
+  <div class="legal-nav-logo"><img src="logo.png" alt="Passion Gourmand'" /></div>
+  <a href="index.html" class="legal-nav-back">← Retour au site</a>
+</nav>
+
+<div class="legal-hero">
+  <p class="legal-hero-tag">Sécurité alimentaire</p>
+  <h1>Informations sur les Allergènes</h1>
+  <p>Conformément au Règlement UE n°1169/2011 et au décret n°2015-447 du 17 avril 2015</p>
+</div>
+
+<div class="legal-container">
+  <div class="legal-alert" style="margin-bottom:32px">
+    <p><strong>⚠️ Avertissement important :</strong> Toutes nos préparations sont réalisées dans un laboratoire artisanal où les 14 allergènes majeurs peuvent être présents. En cas d'allergie sévère ou d'intolérance, veuillez impérativement nous contacter avant votre commande afin d'évaluer les risques de contamination croisée. Passion Gourmand' ne peut garantir l'absence totale de traces d'allergènes.</p>
+  </div>
+
+  <section class="legal-section">
+    <h2>Les 14 allergènes majeurs — Présence dans nos préparations</h2>
+    <p>Le règlement européen n°1169/2011 impose l'information sur 14 substances allergènes. Voici leur statut dans nos préparations habituelles :</p>
+
+    <div class="allergen-grid">
+      <div class="allergen-card present">
+        <div class="allergen-icon">🌾</div>
+        <div class="allergen-name">Gluten</div>
+        <span class="allergen-status status-present">Présent</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Blé, seigle, orge dans la majorité des pâtisseries</p>
+      </div>
+      <div class="allergen-card present">
+        <div class="allergen-icon">🥚</div>
+        <div class="allergen-name">Œufs</div>
+        <span class="allergen-status status-present">Présent</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Dans la quasi-totalité des préparations pâtissières</p>
+      </div>
+      <div class="allergen-card present">
+        <div class="allergen-icon">🥛</div>
+        <div class="allergen-name">Lait</div>
+        <span class="allergen-status status-present">Présent</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Beurre, crème, lait dans la plupart des recettes</p>
+      </div>
+      <div class="allergen-card present">
+        <div class="allergen-icon">🥜</div>
+        <div class="allergen-name">Fruits à coque</div>
+        <span class="allergen-status status-present">Présent</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Amandes, noisettes, noix selon les recettes</p>
+      </div>
+      <div class="allergen-card present">
+        <div class="allergen-icon">🌻</div>
+        <div class="allergen-name">Soja</div>
+        <span class="allergen-status status-possible">Traces possibles</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Présent dans certains chocolats et préparations</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🥜</div>
+        <div class="allergen-name">Arachides</div>
+        <span class="allergen-status status-possible">Traces possibles</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Contamination croisée possible en laboratoire</p>
+      </div>
+      <div class="allergen-card present">
+        <div class="allergen-icon">🫘</div>
+        <div class="allergen-name">Graines de sésame</div>
+        <span class="allergen-status status-possible">Selon recettes</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Utilisé dans certaines préparations traiteur</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🐟</div>
+        <div class="allergen-name">Poissons</div>
+        <span class="allergen-status status-possible">Traiteur uniquement</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Présent dans certains menus traiteur</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🦐</div>
+        <div class="allergen-name">Crustacés</div>
+        <span class="allergen-status status-possible">Traiteur uniquement</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Présent dans certains menus traiteur</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🐚</div>
+        <div class="allergen-name">Mollusques</div>
+        <span class="allergen-status status-possible">Traiteur uniquement</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Présent dans certains menus traiteur</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🌿</div>
+        <div class="allergen-name">Céleri</div>
+        <span class="allergen-status status-possible">Traiteur uniquement</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Présent dans certains plats traiteur</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🟡</div>
+        <div class="allergen-name">Moutarde</div>
+        <span class="allergen-status status-possible">Traiteur uniquement</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Présent dans certaines sauces traiteur</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🫐</div>
+        <div class="allergen-name">Lupin</div>
+        <span class="allergen-status status-possible">Traces possibles</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Peut être présent dans certaines farines</p>
+      </div>
+      <div class="allergen-card">
+        <div class="allergen-icon">🍷</div>
+        <div class="allergen-name">Anhydride sulfureux</div>
+        <span class="allergen-status status-possible">Selon recettes</span>
+        <p style="font-size:0.75rem;color:#6B4060;margin-top:6px">Présent dans certains fruits secs ou vins</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="legal-section">
+    <h2>Comment nous commander avec une allergie ?</h2>
+    <p>Si vous ou l'un de vos convives souffrez d'une allergie alimentaire, voici la démarche à suivre :</p>
+    <ol>
+      <li><strong>Contactez-nous avant de passer commande</strong> en précisant l'allergie concernée</li>
+      <li>Nous évaluerons ensemble la faisabilité d'une préparation adaptée</li>
+      <li>Nous vous informerons des risques de contamination croisée dans notre laboratoire</li>
+      <li>Si possible, nous proposerons des alternatives ou des recettes adaptées</li>
+    </ol>
+    <div class="legal-alert">
+      <p><strong>Important :</strong> Pour les allergies sévères (anaphylaxie), sachez que notre laboratoire artisanal n'est pas certifié "sans allergènes". Nous ne pouvons garantir l'absence totale de contamination croisée même pour des recettes n'incluant pas l'allergène concerné. La décision finale appartient au client ou à son médecin.</p>
+    </div>
+    <p>Contactez-nous : <strong>+590 690 46 72 09</strong> — <strong>@passion.gourmand</strong> sur Instagram</p>
+  </section>
+
+  <section class="legal-section">
+    <h2>Base réglementaire</h2>
+    <p>Cette page est établie conformément à :</p>
+    <ul>
+      <li>Règlement (UE) n°1169/2011 concernant l'information des consommateurs sur les denrées alimentaires</li>
+      <li>Décret n°2015-447 du 17 avril 2015 relatif à l'information des consommateurs sur les allergènes</li>
+      <li>Règlement (CE) n°852/2004 relatif à l'hygiène des denrées alimentaires</li>
+    </ul>
+  </section>
+</div>
+
+<footer class="legal-footer">
+  <p>© 2026 Passion Gourmand' — <a href="index.html">Retour au site</a> · <a href="cgv.html">CGV</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+</footer>
+</body>
+</html>

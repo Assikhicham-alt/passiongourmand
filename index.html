@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Passion Gourmand' — Traiteur · Cake Designer · Chef à Domicile</title>
+  <meta name="description" content="Passion Gourmand' — Pâtissière, Cake Designer & Traiteur en Guadeloupe. Sublimez vos papilles avec des créations sucrées et salées sur mesure." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Passion Gourmand'" class="nav-logo-img" />
+      </a>
+      <nav class="nav-links">
+        <a href="services.html">Services</a>
+        <a href="creations.html">Créations</a>
+        <a href="about.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="connexion.html" id="navAccountLink">Mon compte</a>
+        <a href="#contact" class="btn-grad-pill">Commander</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Mode nuit">
+          <span class="toggle-icon sun">☀️</span>
+          <span class="toggle-icon moon">🌙</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="services.html" class="mobile-link">Services</a>
+      <a href="creations.html" class="mobile-link">Créations</a>
+      <a href="about.html" class="mobile-link">À propos</a>
+      <a href="faq.html" class="mobile-link">FAQ</a>
+      <a href="connexion.html" class="mobile-link" id="mobileAccountLink">Mon compte</a>
+      <a href="#contact" class="mobile-link highlight">Commander</a>
+    </div>
+  </header>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-gradient-bg"></div>
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+    <div class="blob blob-3"></div>
+    <span class="float-emoji">🎂</span>
+    <span class="float-emoji">🍰</span>
+    <span class="float-emoji">🥐</span>
+    <span class="float-emoji">🍮</span>
+    <span class="float-emoji">🧁</span>
+    <span class="float-emoji">🍓</span>
+    <div class="hero-content">
+      <div class="hero-tag-pill">✨ <span>Tout pour sublimer vos papilles</span></div>
+      <h1 class="hero-title">
+        <span class="hero-script">Passion</span>
+        <span class="hero-serif">Gourmand'</span>
+      </h1>
+      <p class="hero-sub">Traiteur &nbsp;·&nbsp; Cake Designer &nbsp;·&nbsp; Chef à Domicile</p>
+      <div class="hero-ctas">
+        <a href="#contact" class="btn-primary">Commander maintenant</a>
+        <a href="creations.html" class="btn-ghost">Voir nos créations</a>
+      </div>
+    </div>
+    <div class="hero-scroll-hint"><div class="scroll-dot"></div>Découvrir</div>
+  </section>
+
+  <!-- TICKER -->
+  <div class="ticker-wrap">
+    <div class="ticker">
+      <span>🎂 Cake Design sur mesure</span><span>·</span>
+      <span>🍰 Pâtisseries artisanales</span><span>·</span>
+      <span>🥘 Service Traiteur</span><span>·</span>
+      <span>👨‍🍳 Chef à domicile</span><span>·</span>
+      <span>🎉 Événements inoubliables</span><span>·</span>
+      <span>🎂 Cake Design sur mesure</span><span>·</span>
+      <span>🍰 Pâtisseries artisanales</span><span>·</span>
+      <span>🥘 Service Traiteur</span><span>·</span>
+      <span>👨‍🍳 Chef à domicile</span><span>·</span>
+      <span>🎉 Événements inoubliables</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- RUBRIQUES TEASER -->
+  <section style="padding:80px 0;background:var(--off-white)">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag reveal">Explorez</p>
+        <h2 class="section-title reveal delay-1">Tout ce que nous <em>offrons</em></h2>
+      </div>
+      <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:24px;margin-top:48px">
+        <a href="services.html" class="rubrique-card reveal delay-1">
+          <div class="rubrique-icon">🎂</div>
+          <h3>Nos Services</h3>
+          <p>Cake design, pâtisserie, traiteur et chef à domicile — tout sur mesure.</p>
+          <span class="rubrique-link">Découvrir →</span>
+        </a>
+        <a href="creations.html" class="rubrique-card reveal delay-2">
+          <div class="rubrique-icon">📸</div>
+          <h3>Nos Créations</h3>
+          <p>Galerie de nos plus belles réalisations et dernières publications Instagram.</p>
+          <span class="rubrique-link">Voir la galerie →</span>
+        </a>
+        <a href="about.html" class="rubrique-card reveal delay-3">
+          <div class="rubrique-icon">👩‍🍳</div>
+          <h3>Notre Histoire</h3>
+          <p>5 ans d'expérience au service de vos événements en Guadeloupe.</p>
+          <span class="rubrique-link">En savoir plus →</span>
+        </a>
+        <a href="faq.html" class="rubrique-card reveal delay-4">
+          <div class="rubrique-icon">💬</div>
+          <h3>FAQ</h3>
+          <p>Délais, livraison, personnalisation… toutes vos questions ont une réponse.</p>
+          <span class="rubrique-link">Lire la FAQ →</span>
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- AVIS CLIENTS -->
+  <section class="testimonials" id="avis">
+    <div class="container" style="margin-bottom:56px">
+      <div class="section-header">
+        <p class="section-tag reveal" style="-webkit-text-fill-color:unset;color:#F9C74F;background:none;">Témoignages</p>
+        <h2 class="section-title reveal delay-1" style="color:#fff">Ce qu'ils en <em>disent</em></h2>
+      </div>
+    </div>
+    <div class="testi-wrap">
+      <div class="testi-scroll">
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Le gâteau de mariage était absolument magnifique et délicieux. Tous nos invités ont été émerveillés. Merci infiniment !"</p>
+          <div class="testi-author"><div class="testi-avatar">M</div><div><strong>Marie L.</strong><span>Mariage en Guadeloupe</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Service traiteur impeccable pour notre soirée d'entreprise. Les plats étaient raffinés, la présentation sublime."</p>
+          <div class="testi-author"><div class="testi-avatar">J</div><div><strong>Jean-Pierre V.</strong><span>Événement professionnel</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Les pâtisseries pour l'anniversaire de ma fille étaient un vrai régal ! Elle a adoré son gâteau personnalisé."</p>
+          <div class="testi-author"><div class="testi-avatar">S</div><div><strong>Sophie R.</strong><span>Anniversaire enfant</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Un chef à domicile exceptionnel ! Repas gastronomique pour 20 personnes, tout était parfait du début à la fin."</p>
+          <div class="testi-author"><div class="testi-avatar">C</div><div><strong>Claire M.</strong><span>Chef à domicile</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Des entremets à couper le souffle. La présentation est digne des plus grandes pâtisseries, et le goût est incroyable."</p>
+          <div class="testi-author"><div class="testi-avatar">A</div><div><strong>Amélie D.</strong><span>Commande pâtisserie</span></div></div>
+        </div>
+        <!-- duplicate for infinite scroll -->
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Le gâteau de mariage était absolument magnifique et délicieux. Tous nos invités ont été émerveillés. Merci infiniment !"</p>
+          <div class="testi-author"><div class="testi-avatar">M</div><div><strong>Marie L.</strong><span>Mariage en Guadeloupe</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Service traiteur impeccable pour notre soirée d'entreprise. Les plats étaient raffinés, la présentation sublime."</p>
+          <div class="testi-author"><div class="testi-avatar">J</div><div><strong>Jean-Pierre V.</strong><span>Événement professionnel</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Les pâtisseries pour l'anniversaire de ma fille étaient un vrai régal ! Elle a adoré son gâteau personnalisé."</p>
+          <div class="testi-author"><div class="testi-avatar">S</div><div><strong>Sophie R.</strong><span>Anniversaire enfant</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Un chef à domicile exceptionnel ! Repas gastronomique pour 20 personnes, tout était parfait du début à la fin."</p>
+          <div class="testi-author"><div class="testi-avatar">C</div><div><strong>Claire M.</strong><span>Chef à domicile</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Des entremets à couper le souffle. La présentation est digne des plus grandes pâtisseries, et le goût est incroyable."</p>
+          <div class="testi-author"><div class="testi-avatar">A</div><div><strong>Amélie D.</strong><span>Commande pâtisserie</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-grad-bg"></div>
+    <div class="container">
+      <div class="contact-wrap">
+        <div class="contact-left reveal-left">
+          <p class="section-tag">Nous contacter</p>
+          <h2 class="section-title">Prêt à <em>commander</em> ?</h2>
+          <p class="contact-desc">Pour toute commande, devis ou renseignement, remplissez le formulaire ou contactez-nous directement. Nous répondons rapidement !</p>
+          <div class="contact-methods">
+            <a href="tel:+590690467209" class="contact-method">
+              <div class="method-icon">📞</div>
+              <div><strong>Par téléphone</strong><span>+590 690 46 72 09</span></div>
+            </a>
+            <a href="https://www.instagram.com/passion.gourmand/" target="_blank" class="contact-method">
+              <div class="method-icon">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="white"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+              </div>
+              <div><strong>Sur Instagram</strong><span>@passion.gourmand</span></div>
+            </a>
+          </div>
+        </div>
+        <div class="reveal-right">
+          <form class="contact-form" id="contactForm">
+            <h3>Envoyer un message ✉️</h3>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="nom">Votre nom</label>
+                <input type="text" id="nom" placeholder="Marie Dupont" required />
+              </div>
+              <div class="form-group">
+                <label for="contactEmail">Email</label>
+                <input type="email" id="contactEmail" placeholder="votre@email.com" />
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="form-group">
+                <label for="tel">Téléphone</label>
+                <input type="tel" id="tel" placeholder="+590 690 00 00 00" />
+              </div>
+              <div class="form-group">
+                <label for="occasion">Type d'occasion</label>
+                <select id="occasion">
+                  <option value="">Choisir...</option>
+                  <option>Mariage</option>
+                  <option>Anniversaire</option>
+                  <option>Baptême / Communion</option>
+                  <option>Événement professionnel</option>
+                  <option>Chef à domicile</option>
+                  <option>Autre</option>
+                </select>
+              </div>
+            </div>
+            <div class="form-group">
+              <label for="eventDate">Date de l'événement</label>
+              <input type="date" id="eventDate" />
+            </div>
+            <div class="form-group">
+              <label for="message">Votre message</label>
+              <textarea id="message" rows="4" placeholder="Décrivez votre projet, vos souhaits, le nombre de personnes..."></textarea>
+            </div>
+            <button type="submit" class="btn-primary full">Envoyer la demande</button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-script">Passion</span>
+        <span class="logo-bold">GOURMAND'</span>
+        <p>Traiteur · Cake Designer · Chef à Domicile<br />Guadeloupe — +590 690 46 72 09</p>
+        <div class="footer-social-row" style="margin-top:16px">
+          <a href="https://www.instagram.com/passion.gourmand/" target="_blank" class="social-btn">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          </a>
+          <a href="tel:+590690467209" class="social-btn">📞</a>
+        </div>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="services.html">Nos services</a>
+        <a href="creations.html">Galerie créations</a>
+        <a href="about.html">Notre histoire</a>
+        <a href="faq.html">FAQ</a>
+        <a href="#contact">Commander</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="services.html">Cake Design</a>
+        <a href="services.html">Pâtisserie artisanale</a>
+        <a href="services.html">Service Traiteur</a>
+        <a href="services.html">Chef à domicile</a>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cgu.html">CGU</a>
+        <a href="cgv.html">CGV</a>
+        <a href="politique-confidentialite.html">Confidentialité</a>
+        <a href="allergenes.html">Allergènes</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Passion Gourmand' — Tous droits réservés &nbsp;·&nbsp;
+        <a href="mentions-legales.html">Mentions légales</a> &nbsp;·&nbsp;
+        <a href="politique-confidentialite.html">Confidentialité</a>
+      </p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP FLOATING BUTTON -->
+  <a href="https://wa.me/590690467209" target="_blank" class="whatsapp-btn" aria-label="Contacter sur WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <!-- COOKIE BANNER -->
+  <div class="cookie-banner" id="cookieBanner">
+    <div class="cookie-content">
+      <span class="cookie-icon">🍪</span>
+      <div class="cookie-text">
+        <strong>Ce site utilise des cookies</strong>
+        <p>Nous utilisons des cookies pour améliorer votre expérience. <a href="politique-confidentialite.html">Politique de confidentialité</a>.</p>
+      </div>
+      <div class="cookie-actions">
+        <button class="cookie-btn-refuse" id="cookieRefuse">Refuser</button>
+        <button class="cookie-btn-accept" id="cookieAccept">Accepter</button>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

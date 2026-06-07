@@ -1,0 +1,12 @@
+{
+  "name": "passion-gourmand",
+  "version": "1.0.0",
+  "description": "Passion Gourmand' — Traiteur · Cake Designer · Chef à Domicile, Guadeloupe",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

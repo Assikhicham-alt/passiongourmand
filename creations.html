@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Nos Créations — Passion Gourmand'</title>
+  <meta name="description" content="Galerie de créations Passion Gourmand' — gâteaux, pâtisseries, buffets traiteur en Guadeloupe." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Passion Gourmand'" class="nav-logo-img" />
+      </a>
+      <nav class="nav-links">
+        <a href="services.html">Services</a>
+        <a href="creations.html" style="opacity:1;font-weight:700">Créations</a>
+        <a href="about.html">À propos</a>
+        <a href="faq.html">FAQ</a>
+        <a href="connexion.html" id="navAccountLink">Mon compte</a>
+        <a href="index.html#contact" class="btn-grad-pill">Commander</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Mode nuit">
+          <span class="toggle-icon sun">☀️</span>
+          <span class="toggle-icon moon">🌙</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="services.html" class="mobile-link">Services</a>
+      <a href="creations.html" class="mobile-link">Créations</a>
+      <a href="about.html" class="mobile-link">À propos</a>
+      <a href="faq.html" class="mobile-link">FAQ</a>
+      <a href="connexion.html" class="mobile-link" id="mobileAccountLink">Mon compte</a>
+      <a href="index.html#contact" class="mobile-link highlight">Commander</a>
+    </div>
+  </header>
+
+  <!-- PAGE HERO -->
+  <section class="about-page-hero">
+    <div class="hero-tag-pill" style="display:inline-flex;margin-bottom:20px">📸 <span style="margin-left:8px">Galerie</span></div>
+    <h1>Nos <em>Créations</em></h1>
+    <p>Chaque création raconte une histoire. Découvrez quelques-unes de nos plus belles réalisations.</p>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="creations" id="creations" style="padding-top:80px">
+    <div class="container">
+      <div class="gallery-grid">
+        <div class="gallery-item tall reveal-scale delay-1" data-slot="wedding-cake" style="background:linear-gradient(145deg,#fce4ec,#f48fb1)">
+          <div class="gallery-inner"><div class="gallery-emoji">🎂</div><span class="gallery-label">Wedding Cake</span></div>
+        </div>
+        <div class="gallery-item reveal-scale delay-2" data-slot="cake-fleuri" style="background:linear-gradient(145deg,#fff9c4,#ffe082)">
+          <div class="gallery-inner"><div class="gallery-emoji">🌸</div><span class="gallery-label">Cake Fleuri</span></div>
+        </div>
+        <div class="gallery-item reveal-scale delay-3" data-slot="layer-cake" style="background:linear-gradient(145deg,#fce4ec,#ce93d8)">
+          <div class="gallery-inner"><div class="gallery-emoji">🍰</div><span class="gallery-label">Layer Cake</span></div>
+        </div>
+        <div class="gallery-item wide reveal-scale delay-2" data-slot="buffet-traiteur" style="background:linear-gradient(145deg,#e8f5e9,#a5d6a7)">
+          <div class="gallery-inner"><div class="gallery-emoji">🥘</div><span class="gallery-label">Buffet Traiteur</span></div>
+        </div>
+        <div class="gallery-item reveal-scale delay-3" data-slot="verrines" style="background:linear-gradient(145deg,#fff8e1,#ffcc80)">
+          <div class="gallery-inner"><div class="gallery-emoji">🍮</div><span class="gallery-label">Verrines</span></div>
+        </div>
+        <div class="gallery-item reveal-scale delay-4" data-slot="anniversaire" style="background:linear-gradient(145deg,#fbe9e7,#ffab91)">
+          <div class="gallery-inner"><div class="gallery-emoji">🎉</div><span class="gallery-label">Anniversaire</span></div>
+        </div>
+      </div>
+      <div class="gallery-cta reveal">
+        <a href="https://www.instagram.com/passion.gourmand/" target="_blank" class="btn-instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          Voir tout sur Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSTAGRAM FEED -->
+  <section class="insta-section" id="instagram">
+    <div class="container">
+      <div class="section-header">
+        <p class="section-tag reveal">Instagram Live</p>
+        <h2 class="section-title reveal delay-1">Dernières <em>Publications</em></h2>
+        <p class="section-sub reveal delay-2">Nos créations en temps réel — suivez-nous pour ne rien manquer.</p>
+      </div>
+      <div class="insta-grid reveal" id="instaGrid"></div>
+      <div style="text-align:center;margin-top:36px" class="reveal delay-2">
+        <a href="https://www.instagram.com/passion.gourmand/" target="_blank" class="btn-instagram">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+          @passion.gourmand
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding:80px 0;text-align:center;background:var(--off-white)">
+    <div class="container">
+      <h2 class="section-title reveal" style="margin-bottom:24px">Vous avez un projet <em>en tête</em> ?</h2>
+      <a href="index.html#contact" class="btn-primary reveal delay-1">Demander un devis →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-script">Passion</span><span class="logo-bold">GOURMAND'</span>
+        <p>Traiteur · Cake Designer · Chef à Domicile<br />Guadeloupe — +590 690 46 72 09</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="services.html">Nos services</a>
+        <a href="creations.html">Galerie créations</a>
+        <a href="about.html">Notre histoire</a>
+        <a href="faq.html">FAQ</a>
+        <a href="index.html#contact">Commander</a>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cgu.html">CGU</a>
+        <a href="cgv.html">CGV</a>
+        <a href="politique-confidentialite.html">Confidentialité</a>
+        <a href="allergenes.html">Allergènes</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Passion Gourmand' — <a href="index.html">Accueil</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <a href="https://wa.me/590690467209" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" /><meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>À propos — Passion Gourmand'</title>
+  <meta name="description" content="L'histoire de Passion Gourmand' — Pâtissière, Cake Designer & Traiteur en Guadeloupe." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400;1,600&family=Lato:wght@300;400;700;900&family=Dancing+Script:wght@600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- NAV -->
+  <header class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <img src="logo.png" alt="Passion Gourmand'" class="nav-logo-img" />
+      </a>
+      <nav class="nav-links">
+        <a href="index.html#services">Services</a>
+        <a href="index.html#creations">Créations</a>
+        <a href="about.html" style="opacity:1;font-weight:700">À propos</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="connexion.html" id="navAccountLink">Mon compte</a>
+        <a href="index.html#contact" class="btn-grad-pill">Commander</a>
+      </nav>
+      <div class="nav-actions">
+        <button class="dark-toggle" id="darkToggle" aria-label="Mode nuit">
+          <span class="toggle-icon sun">☀️</span>
+          <span class="toggle-icon moon">🌙</span>
+        </button>
+        <button class="burger" id="burger" aria-label="Menu">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu">
+      <a href="index.html#services" class="mobile-link">Services</a>
+      <a href="index.html#creations" class="mobile-link">Créations</a>
+      <a href="about.html" class="mobile-link">À propos</a>
+      <a href="index.html#faq" class="mobile-link">FAQ</a>
+      <a href="connexion.html" class="mobile-link" id="mobileAccountLink">Mon compte</a>
+      <a href="index.html#contact" class="mobile-link highlight">Commander</a>
+    </div>
+  </header>
+
+  <!-- ABOUT HERO -->
+  <section class="about-page-hero">
+    <div class="hero-tag-pill" style="display:inline-flex;margin-bottom:20px">🎂 <span style="margin-left:8px">Notre histoire</span></div>
+    <h1>Une passion <em>transformée<br/>en métier</em></h1>
+    <p>Bienvenue dans l'univers de Passion Gourmand', née d'un amour profond pour la pâtisserie et la gastronomie en Guadeloupe.</p>
+  </section>
+
+  <!-- HISTOIRE -->
+  <section class="about" id="about" style="padding-top:80px">
+    <div class="about-grad-bg"></div>
+    <div class="container about-grid">
+      <div class="about-visual reveal-left">
+        <div class="about-img-wrap">
+          <div class="about-phone-mockup" data-slot="chef-image" id="chefPhoto">👩‍🍳</div>
+          <div class="about-float-card top">
+            <span class="float-card-icon">🎂</span>
+            <div class="float-card-text">
+              <strong>500+ créations</strong>
+              <span>gâteaux sur mesure</span>
+            </div>
+          </div>
+          <div class="about-float-card bottom">
+            <span class="float-card-icon">⭐</span>
+            <div class="float-card-text">
+              <strong>Note 5/5</strong>
+              <span>clients satisfaits</span>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="about-text reveal-right">
+        <p class="section-tag">Notre histoire</p>
+        <h2 class="section-title">Passion <em>Gourmand'</em></h2>
+        <p>Bienvenue chez <strong>Passion Gourmand'</strong> — né d'un amour profond pour la pâtisserie et la gastronomie, ce projet est avant tout une invitation à partager des moments de bonheur autour de la table.</p>
+        <p style="margin-top:16px">Que ce soit pour un mariage intime, un anniversaire mémorable ou un repas d'entreprise, chaque prestation est pensée sur mesure, avec des produits frais et de qualité, pour sublimer vos papilles et créer des souvenirs inoubliables.</p>
+        <p style="margin-top:16px">Basée en Guadeloupe, Passion Gourmand' intervient sur tout le territoire et s'adapte à chaque projet avec créativité et professionnalisme. Chaque gâteau, chaque plat, chaque événement est une nouvelle aventure culinaire.</p>
+        <div class="values-grid" style="margin-top:36px">
+          <div class="value-card">
+            <div class="value-icon">🌿</div>
+            <strong>Produits frais</strong>
+            <p>Ingrédients sélectionnés avec soin</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">✨</div>
+            <strong>Sur mesure</strong>
+            <p>Chaque création adaptée à vos envies</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">❤️</div>
+            <strong>Fait avec amour</strong>
+            <p>La passion dans chaque bouchée</p>
+          </div>
+          <div class="value-card">
+            <div class="value-icon">🚀</div>
+            <strong>Livraison & déplacement</strong>
+            <p>On vient chez vous</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- NUMBERS -->
+  <div class="numbers-strip">
+    <div class="container">
+      <div class="numbers-grid">
+        <div class="number-item reveal delay-1">
+          <div class="number-val">500+</div>
+          <div class="number-label">Gâteaux créés</div>
+        </div>
+        <div class="number-item reveal delay-2">
+          <div class="number-val">200+</div>
+          <div class="number-label">Événements traiteur</div>
+        </div>
+        <div class="number-item reveal delay-3">
+          <div class="number-val">5★</div>
+          <div class="number-label">Note moyenne</div>
+        </div>
+        <div class="number-item reveal delay-4">
+          <div class="number-val">5 ans</div>
+          <div class="number-label">D'expérience</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TESTIMONIALS -->
+  <section class="testimonials" id="testimonials">
+    <div class="container" style="margin-bottom:56px">
+      <div class="section-header">
+        <p class="section-tag reveal" style="-webkit-text-fill-color:unset;color:#F9C74F;background:none;">Témoignages</p>
+        <h2 class="section-title reveal delay-1" style="color:#fff">Ce qu'ils en <em>disent</em></h2>
+      </div>
+    </div>
+    <div class="testi-wrap">
+      <div class="testi-scroll">
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Le gâteau de mariage était absolument magnifique et délicieux. Tous nos invités ont été émerveillés. Merci infiniment !"</p>
+          <div class="testi-author"><div class="testi-avatar">M</div><div><strong>Marie L.</strong><span>Mariage en Guadeloupe</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Service traiteur impeccable pour notre soirée d'entreprise. Les plats étaient raffinés, la présentation sublime."</p>
+          <div class="testi-author"><div class="testi-avatar">J</div><div><strong>Jean-Pierre V.</strong><span>Événement professionnel</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Les pâtisseries pour l'anniversaire de ma fille étaient un vrai régal ! Elle a adoré son gâteau personnalisé."</p>
+          <div class="testi-author"><div class="testi-avatar">S</div><div><strong>Sophie R.</strong><span>Anniversaire enfant</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Un chef à domicile exceptionnel ! Repas gastronomique pour 20 personnes, tout était parfait du début à la fin."</p>
+          <div class="testi-author"><div class="testi-avatar">C</div><div><strong>Claire M.</strong><span>Chef à domicile</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Des entremets à couper le souffle. La présentation est digne des plus grandes pâtisseries, et le goût est incroyable."</p>
+          <div class="testi-author"><div class="testi-avatar">A</div><div><strong>Amélie D.</strong><span>Commande pâtisserie</span></div></div>
+        </div>
+        <!-- duplicate -->
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Le gâteau de mariage était absolument magnifique et délicieux. Tous nos invités ont été émerveillés. Merci infiniment !"</p>
+          <div class="testi-author"><div class="testi-avatar">M</div><div><strong>Marie L.</strong><span>Mariage en Guadeloupe</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Service traiteur impeccable pour notre soirée d'entreprise. Les plats étaient raffinés, la présentation sublime."</p>
+          <div class="testi-author"><div class="testi-avatar">J</div><div><strong>Jean-Pierre V.</strong><span>Événement professionnel</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Les pâtisseries pour l'anniversaire de ma fille étaient un vrai régal ! Elle a adoré son gâteau personnalisé."</p>
+          <div class="testi-author"><div class="testi-avatar">S</div><div><strong>Sophie R.</strong><span>Anniversaire enfant</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Un chef à domicile exceptionnel ! Repas gastronomique pour 20 personnes, tout était parfait du début à la fin."</p>
+          <div class="testi-author"><div class="testi-avatar">C</div><div><strong>Claire M.</strong><span>Chef à domicile</span></div></div>
+        </div>
+        <div class="testi-card">
+          <div class="testi-stars">⭐⭐⭐⭐⭐</div>
+          <p>"Des entremets à couper le souffle. La présentation est digne des plus grandes pâtisseries, et le goût est incroyable."</p>
+          <div class="testi-author"><div class="testi-avatar">A</div><div><strong>Amélie D.</strong><span>Commande pâtisserie</span></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section style="padding:80px 0;text-align:center;background:var(--off-white)">
+    <div class="container">
+      <p class="section-tag" style="margin-bottom:12px">Prêt à créer ensemble ?</p>
+      <h2 class="section-title reveal" style="margin-bottom:24px">Contactez-nous pour <em>votre projet</em></h2>
+      <a href="index.html#contact" class="btn-primary reveal delay-1">Faire une demande →</a>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <span class="logo-script">Passion</span>
+        <span class="logo-bold">GOURMAND'</span>
+        <p>Traiteur · Cake Designer · Chef à Domicile<br />Guadeloupe — +590 690 46 72 09</p>
+      </div>
+      <div class="footer-col">
+        <h4>Navigation</h4>
+        <a href="index.html#services">Nos services</a>
+        <a href="index.html#creations">Galerie créations</a>
+        <a href="about.html">Notre histoire</a>
+        <a href="index.html#faq">FAQ</a>
+        <a href="index.html#contact">Commander</a>
+      </div>
+      <div class="footer-col">
+        <h4>Services</h4>
+        <a href="index.html#contact">Cake Design</a>
+        <a href="index.html#contact">Pâtisserie artisanale</a>
+        <a href="index.html#contact">Service Traiteur</a>
+        <a href="index.html#contact">Chef à domicile</a>
+      </div>
+      <div class="footer-col">
+        <h4>Légal</h4>
+        <a href="mentions-legales.html">Mentions légales</a>
+        <a href="cgu.html">CGU</a>
+        <a href="cgv.html">CGV</a>
+        <a href="politique-confidentialite.html">Confidentialité</a>
+        <a href="allergenes.html">Allergènes</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Passion Gourmand' — <a href="index.html">Accueil</a> · <a href="mentions-legales.html">Mentions légales</a></p>
+    </div>
+  </footer>
+
+  <!-- WHATSAPP -->
+  <a href="https://wa.me/590690467209" target="_blank" class="whatsapp-btn" aria-label="WhatsApp">
+    <svg viewBox="0 0 24 24" fill="currentColor" width="28" height="28"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
